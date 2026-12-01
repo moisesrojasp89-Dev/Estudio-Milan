@@ -1,0 +1,15 @@
+/* Tipografías locales auto-alojadas (.woff2 latin · font-display: swap · 0 peticiones externas) */
+@font-face {
+  font-family: 'Bodoni Moda';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url('../assets/fonts/bodoni-moda-latin.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Karla';
+  font-style: normal;
+  font-weight: 400 800;
+  font-display: swap;
+  src: url('../assets/fonts/karla-latin.woff2') format('woff2');
+}
